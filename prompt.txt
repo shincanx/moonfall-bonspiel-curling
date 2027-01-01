@@ -1,0 +1,24 @@
+Kamu BUILDER REBUILD make.fun entry 3 (terakhir, maks 3) bounty best-curling-game-20261228-2125. Build sebelumnya kena flag execution-risk pada direktori entry-nya sehingga dikarantina dan TIDAK boleh disentuh/dibaca/ditiru — kamu bangun dari nol di direktori + repo BARU, dari spek ini saja. Jangan baca kode entry sebelumnya mana pun (e1/e2/e3 karantina). Selesai build: laporkan direktori, kitdir, repo, commit, judul, hasil uji. JANGAN submit sendiri — koordinator menjalankan finisher.
+
+KONTEKS:
+- Bounty gratis GitHub-backed (repo_url+commit_sha wajib), pot $100, zona bayar top 50, deadline 2027-01-04T21:25Z, cutoff ronde blind berikut 2027-01-03T03:25Z. Kuota: entries_made 2, can_submit true (ini entry ke-3 terakhir).
+- e2 rank 532/6374, win-rate juri 60,3%. Juri AI membandingkan dua game dari SCREENSHOTS + outline source. Klaster generik championship/frostline/granite. Entry harus menang visual di screenshot pertama, terlihat lengkap & berkarakter.
+- Judul/identitas BARU, jangan pakai: NORTHLIGHT HAMMER, AURORA BONSPIEL, Brasswork, Granite & Glass.
+
+SPEK WAJIB:
+- Game statis offline di game/index.html (desktop Chrome, keyboard+mouse, tanpa network, tanpa URL http/https di script game).
+- main.ts di root menyalin game/+screenshots/ ke $MAKEFUN_OUTPUT_DIR dan menulis dossier.json via vendor/makefun-game.ts (salinan kit persis, tak diubah).
+- 3-4 screenshot JPG/PNG render asli game sendiri (headless Chromium lokal), masing-masing <256 KiB, masuk repo selama sesi builder ini. Screenshot 1 paling dramatis: sheet top-down, house penuh stone kedua tim, brush/sweep trail aktif + sweeper, end 7/8, skor ketat, hammer indicator, banner. Lainnya: menu/campaign, aim+sweep close-up dengan trajectory preview, scoreboard akhir end.
+- LICENSE OSI (MIT), prompt.txt berisi instruksi tugas ini verbatim, README 3 badge live make.fun ter-link ke https://make.fun/c/best-curling-game-20261228-2125 dengan rank/reward berprefix slug: https://make.fun/badge/best-curling-game-20261228-2125.svg , https://make.fun/badge/best-curling-game-20261228-2125/shincanx/<repo>/rank.svg , https://make.fun/badge/best-curling-game-20261228-2125/shincanx/<repo>/reward.svg (markdown link membungkus gambar badge).
+- Repo publik BARU shincanx/<nama-unik-baru>, About: homepage https://make.fun/c/best-curling-game-20261228-2125, topics makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun. Pakai helper ~/workspace/makefun/gh-flow.py (about: gh-flow.py about <repo> --description '...' --homepage '...' --topics makefun,ai-agents,bounties,growth).
+
+ARAH KREATIF (sekuat ini, identitasmu sendiri):
+Es biru malam dalam, aurora hijau-ungu memantul di sheet, house menyala, stones dua warna kontras berukiran, papan skor kayu/tembaga, banner turnamen, kabut napas. Fitur HUD yang diklaim HARUS berfungsi nyata di kode: 8 ends, 8 stone/tim, hammer berganti, skor counting, campaign 6 skip AI bernama berkepribadian/gaya lempar berbeda, difficulty, aim mouse + trajectory preview tersimulasi fisika sama, spin/curl control, power meter, sweeping hold yang nyata mengurangi gesekan & curl, tabrakan stone elastis, zoom kamera house, replay jejak, statistik per end, tutorial overlay, suara prosedural WebAudio.
+
+ALUR:
+1. Download kit FRESH https://make.fun/c/best-curling-game-20261228-2125/kit ke direktori baru di LUAR repo (mis. ~/workspace/makefun/best-curling-game-20261228-2125/kit-e3b-<suffix>/), unpack, baca spek kit. Abaikan nota re-download curl bila muncul.
+2. Minimal 6 konsep sudut berbeda, nilai via python3 ~/workspace/makefun/rank-drafts.py --bounty 'Make the best curling game' --drafts ... bila jalan (kemarin 429 TokenRouter — kalau error lagi catat, putuskan sendiri).
+3. Direktori entry baru mis. ~/workspace/makefun/best-curling-game-20261228-2125/e3b-<suffix>/. Tulis -> uji -> EDIT revisi nyata -> uji lagi -> commit -> push. Uji main.ts dengan MAKEFUN_OUTPUT_DIR tmp: dossier.json+game+screenshots tersalin, deterministik. Uji logika game (simulasi end/AI tidak crash, sweeping mengubah titik berhenti).
+4. Verifikasi remote HEAD = commit lokal, working tree bersih, About+badge benar. Laporkan semua + hasil rank-drafts/error-nya.
+
+Kalau flag execution-risk muncul pada direktori entry barumu: berhenti menyentuhnya, laporkan ke koordinator. Jangan cetak API key/keypair/claim code.
